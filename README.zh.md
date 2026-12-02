@@ -14,7 +14,7 @@ DeepSeek Harness 插件，用于减少因无效沙箱提权请求而失败的工
 dsh plugin --profile web add github:over04/dsh-sandbox-escalation-fix#main
 ```
 
-如果使用其他 Profile，把 `web` 换成对应名称。要固定版本，可以把 `main` 换成提交 SHA。安装后重启 DSH，无需额外配置。
+通过 [DSH 插件索引](https://github.com/over04/plugin-index) 安装可发现后续版本。手动指定版本时，将命令中的 `main` 替换为[发布目录](https://github.com/over04/dsh-sandbox-escalation-fix/blob/dist/dsh-distributions.json)中对应的完整 `commit`。安装后重启 DSH。
 
 如果要从本地安装，按下方命令完成构建，再用仓库的绝对路径替换安装命令中的 `github:` 参数。
 

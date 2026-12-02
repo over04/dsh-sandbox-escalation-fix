@@ -14,7 +14,7 @@ The plugin shows the model only the escalation options available in the current 
 dsh plugin --profile web add github:over04/dsh-sandbox-escalation-fix#main
 ```
 
-If you use a different profile, replace `web` with its name. To pin a version, replace `main` with a commit SHA. Restart DSH after installing; no plugin configuration is required.
+Install through the [DSH plugin index](https://github.com/over04/plugin-index) to discover updates. To pin a version manually, replace `main` with its full `commit` from the [distribution catalog](https://github.com/over04/dsh-sandbox-escalation-fix/blob/dist/dsh-distributions.json). Restart DSH after installation.
 
 To install a local checkout, build it using the commands below and pass the repository's absolute path in place of the `github:` spec.
 

@@ -5,6 +5,11 @@
       "version": "0.2.1-dev.1",
       "source": "4040456b81845563b3748f1d8dcfa88587b07e47",
       "commit": "893a4020c396dc981caa5daa25eaef005444f027"
+    },
+    {
+      "version": "0.2.1",
+      "source": "6352a9adf4ca35eb41c8d8f8c635b9598d2be6d0",
+      "commit": "3df2534670f9e3ff5de428921217fe32d7bae901"
     }
   ]
 }

@@ -4,7 +4,7 @@
 # 1. 本工作流不使用任何长期 npm Token，而是依赖 GitHub Actions 的 OIDC 身份，
 #    由 npm 侧预先配置的 Trusted Publisher 校验仓库、工作流文件名和环境。
 # 2. 因此必须声明 id-token: write；否则 npm CLI 无法换取短期发布凭证，会报 ENEEDAUTH。
-# 3. 触发条件只允许推送 v* 标签或手动触发，避免每次 push 都发布。
+# 3. 该工作流仅允许手动触发；DSH 索引发布由独立工作流负责。
 # 4. publishConfig 已在 package.json 中固定 registry 为 registry.npmjs.org、
 #    访问级别为 public、dist-tag 为 next，所以这里直接执行 npm publish 即可。
 #
@@ -15,9 +15,6 @@
 name: Publish to npm
 
 on:
-  push:
-    tags:
-      - 'v*'
   workflow_dispatch:
 
 permissions:
@@ -55,7 +52,7 @@ jobs:
 
       - name: Check whether this version is already published
         # 首次建包必须由维护者人工完成（Trusted Publishing 要求包已存在），
-        # 因此推送首个标签时该版本可能已经在 Registry 上。
+        # 因此目标版本可能已经在 Registry 上。
         # 这里先查询当前版本，已存在则跳过发布，避免 CI 因重复版本而失败。
         id: check
         run: |

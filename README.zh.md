@@ -41,3 +41,5 @@ npm run build
 ## 许可证
 
 [MIT](LICENSE)
+
+[插件图标](./docs/icon.svg)

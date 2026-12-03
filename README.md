@@ -41,3 +41,5 @@ To run the PTC integration test after building, set `DSH_INSTALL_DIR` to the abs
 ## License
 
 [MIT](LICENSE)
+
+[Plugin icon](./docs/icon.svg)

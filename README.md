@@ -1,5 +1,7 @@
 # dsh-sandbox-escalation-fix
 
+[![DSH Sandbox Escalation Compatibility icon](./docs/icon.svg)](./docs/icon.svg)
+
 English | [简体中文](README.zh.md)
 
 A DeepSeek Harness plugin that reduces failed tool calls caused by invalid sandbox escalation requests.

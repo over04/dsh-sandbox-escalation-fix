@@ -1,7 +1,5 @@
 # dsh-sandbox-escalation-fix
 
-[![DSH 沙箱权限请求兼容图标](./docs/icon.svg)](./docs/icon.svg)
-
 [English](README.md) | 简体中文
 
 DeepSeek Harness 插件，用于减少因无效沙箱提权请求而失败的工具调用。
@@ -43,3 +41,5 @@ npm run build
 ## 许可证
 
 [MIT](LICENSE)
+
+[插件图标](./docs/icon.svg)

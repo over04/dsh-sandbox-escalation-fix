@@ -8,16 +8,18 @@ on:
       action:
         description: '选择操作'
         type: choice
-        options: [release, line]
+        options: [release, bump]
         default: release
       channel:
         description: '发布通道，仅 release 使用'
         type: choice
         options: [alpha, rc, stable]
         default: alpha
-      line:
-        description: '新的版本线，例如 0.2，仅 line 使用'
-        type: string
+      part:
+        description: '版本位，仅 bump 使用，选中即加一'
+        type: choice
+        options: [patch, minor, major]
+        default: patch
 
 permissions:
   contents: write
@@ -41,11 +43,11 @@ jobs:
       test: 'npm test'
     secrets: inherit
 
-  line:
-    if: inputs.action == 'line'
+  bump:
+    if: inputs.action == 'bump'
     uses: over04/plugin-index/.github/workflows/publish.yml@main
     with:
-      line: ${{ inputs.line }}
+      part: ${{ inputs.part }}
       runtime: 'lib/index.mjs,lib/wrapper-protocol.mjs,cordis.patch.yml,package.json,package-lock.json'
       test: 'npm test'
     secrets: inherit

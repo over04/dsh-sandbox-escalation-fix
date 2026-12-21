@@ -24,7 +24,14 @@
       "version": "0.2.2-alpha.1",
       "source": "83adc2796c5d7bb8a90aa1b25d98d2b1467ab5ee",
       "commit": "813d6b56e96d52b500806d28ce71fc7b6013930a",
+      "channel": "alpha",
       "publishedAt": 1796327320
+    },
+    {
+      "version": "0.2.2-dev.2",
+      "source": "b9da4bd8b741c7cf97e458e051cac494ad47793b",
+      "commit": "4193f3c3e12d4dbb84a9e5d2eccdf70ce2f1e0ae",
+      "publishedAt": 1797822043
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "dsh-sandbox-escalation-fix",
-  "version": "0.2.2",
+  "version": "0.2.2-dev.3",
   "description": "Session-aware sandbox escalation compatibility plugin for DeepSeek Harness",
   "keywords": [
     "deepseek-harness",
@@ -58,7 +58,10 @@
     "dsh": ">=0.2.2-rc.5 <=0.3.0-rc.4"
   },
   "dshTest": {
-    "webVersions": ["0.2.2-rc.5", "0.3.0-rc.4"]
+    "webVersions": [
+      "0.2.2-rc.5",
+      "0.3.0-rc.4"
+    ]
   },
   "dsh": {
     "bundle": {

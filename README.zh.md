@@ -1,6 +1,6 @@
 # dsh-sandbox-escalation-fix
 
-[![DSH 0.2.2-rc.5 || 0.3.0-rc.4](https://img.shields.io/badge/DSH-0.2.2--rc.5%20%7C%7C%200.3.0--rc.4-6d28d9)](docs/compatibility.md)
+[![DSH >=0.2.2-rc.5 <=0.3.0-rc.4](https://img.shields.io/badge/DSH-%3E%3D0.2.2--rc.5%20%3C%3D0.3.0--rc.4-6d28d9)](docs/compatibility.md)
 
 [English](README.md) | 简体中文
 

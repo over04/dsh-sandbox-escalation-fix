@@ -11,7 +11,7 @@ jobs:
   verify:
     uses: over04/plugin-index/.github/workflows/verify.yml@main
     with:
-      runtime: 'lib/index.mjs,lib/wrapper-protocol.mjs,cordis.patch.yml,package.json,package-lock.json'
+       runtime: 'lib/index.mjs,cordis.patch.yml,package.json,package-lock.json'
       test: 'npm test'
 
   source:

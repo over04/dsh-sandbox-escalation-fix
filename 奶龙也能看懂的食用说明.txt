@@ -1,1 +1,0 @@
-安装：https://github.com/over04/dsh-sandbox-escalation-fix/blob/main/README.zh.md#安装

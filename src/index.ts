@@ -1,12 +1,7 @@
 import type { Context } from '@deepseek-ai/cordis'
 import z from '@deepseek-ai/schemastery'
-import type {} from '@deepseek-ai/dsh-agent'
 import type {} from '@deepseek-ai/dsh-sandbox-policy'
 import type {} from '@deepseek-ai/dsh-user-approval'
-import { assertSandboxContract, validateDshRuntime } from './compatibility.ts'
-import type { DshRuntimeCompatibility } from './compatibility.ts'
-import { installPtcSchemaProjection } from './ptc-schema-projection.ts'
-import { Supervisor } from './supervisor.ts'
 
 export interface Config {
   logLevel?: 'silent' | 'info' | 'debug'
@@ -17,24 +12,18 @@ export const Config: z<Config> = z.object({
 })
 
 export const name = 'sandbox-escalation-fix'
-export const inject = ['agents', 'tools', 'systemPrompt', 'sandboxPolicy', 'approval']
+// 只依赖 DSH 官方的策略与审批服务。
+export const inject = ['sandboxPolicy', 'approval'] as const
 
 export function startPlugin(
   ctx: Context,
   config: Config = {},
-  compatibility: DshRuntimeCompatibility = validateDshRuntime(),
 ): void {
-  if (compatibility.mode === 'structural') {
-    ctx.logger.warn('dsh-sandbox-escalation-fix: DSH package manifests are hidden by the host; using strict runtime tool-contract validation')
-  }
-  // 契约门禁：只断言插件真正依赖的沙箱契约，不锁版本号。
-  // 官方单纯升版本时这里静默通过；契约变化时在这里明确拒绝激活。
-  assertSandboxContract()
-  const supervisor = new Supervisor(ctx)
-  ctx.effect(() => supervisor.start(), 'sandbox-escalation-fix.lifecycle()')
-  ctx.effect(() => installPtcSchemaProjection(ctx), 'sandbox-escalation-fix.ptc-schema()')
+  // 读取官方接口作为激活契约；插件本身不注册工具或改写执行过程。
+  const policy = ctx.sandboxPolicy.resolve()
+  const approvalPolicy = ctx.approval.config.policy ?? 'ask'
   if ((config.logLevel ?? 'info') !== 'silent') {
-    ctx.logger.info('sandbox-escalation-fix: session-aware tool wrappers enabled')
+    ctx.logger.info(`sandbox-escalation-fix: using official DSH sandbox/approval APIs (mode=${policy.mode}, approval=${approvalPolicy})`)
   }
 }
 

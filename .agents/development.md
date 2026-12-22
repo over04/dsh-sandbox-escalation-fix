@@ -1,4 +1,4 @@
-# 沙箱权限请求兼容开发
+# DSH 官方沙箱与审批 API 桥开发
 
-- **宿主契约**：[兼容性检查](../src/compatibility.ts)约束实际挂载的 DSH 包和工具契约。会话可见参数随有效权限和审批配置变化，实际授权由 DSH 决定。
-- **专项回归**：[真实 PTC 宿主测试](../tests/ptc-host.test.mjs)验证不同会话下外层 `run_code` 的参数投影，由共享测试台注入宿主 npm 包路径。
+- **宿主契约**：插件只注入 `sandboxPolicy` 与 `approval`；Schema、审批请求、执行和结果展示全部由 DSH 官方服务负责。
+- **专项回归**：Vitest 检查官方服务契约和静默激活；构建产物由 `npm run build` 生成。

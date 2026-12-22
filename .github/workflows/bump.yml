@@ -18,6 +18,6 @@ jobs:
     uses: over04/plugin-index/.github/workflows/publish.yml@main
     with:
       part: ${{ inputs.part }}
-       runtime: 'lib/index.mjs,cordis.patch.yml,package.json,package-lock.json'
+      runtime: 'lib/index.mjs,cordis.patch.yml,package.json,package-lock.json'
       test: 'npm test'
     secrets: inherit

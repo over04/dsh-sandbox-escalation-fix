@@ -52,7 +52,14 @@
       "version": "0.2.2-dev.5",
       "source": "c59fbda05c698aad6af8fd8772fa3bac41cb0af1",
       "commit": "7dd4412e08135322f400a78a7c94b81b881db7de",
+      "channel": "dev",
       "publishedAt": 1798172520
+    },
+    {
+      "version": "0.2.2-dev.6",
+      "source": "d3bcbe1309985347c5dbb3bd135197e067f8fcc0",
+      "commit": "a66e379a1ef160eb0e7047aaa9241e46a94817d1",
+      "publishedAt": 1798281509
     }
   ]
 }

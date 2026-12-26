@@ -49,10 +49,10 @@
   },
   "engines": {
     "node": "^22.19.0 || >=24.0.0",
-    "dsh": ">=0.2.2-rc.5 <=0.4.0-alpha.1"
+    "dsh": ">=0.2.2-rc.5 <=0.4.0-alpha.2"
   },
   "dshTest": {
-    "webVersions": ["0.2.2-rc.5", "0.4.0-alpha.1"]
+    "webVersions": ["0.2.2-rc.5", "0.4.0-alpha.2"]
   },
   "dsh": {
     "bundle": {
@@ -61,8 +61,8 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.2",
-    "@deepseek-ai/dsh-sandbox-policy": ">=0.2.2-rc.5 <=0.4.0-alpha.1",
-    "@deepseek-ai/dsh-user-approval": ">=0.2.2-rc.5 <=0.4.0-alpha.1",
+    "@deepseek-ai/dsh-sandbox-policy": ">=0.2.2-rc.5 <=0.4.0-alpha.2",
+    "@deepseek-ai/dsh-user-approval": ">=0.2.2-rc.5 <=0.4.0-alpha.2",
     "@deepseek-ai/schemastery": "^3.18.2"
   },
   "devDependencies": {

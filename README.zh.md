@@ -16,6 +16,6 @@
 
 ## 兼容范围
 
-支持 DSH `>=0.2.2-rc.5 <=0.4.0-alpha.1`。
+支持 DSH `>=0.2.2-rc.5 <=0.4.0-alpha.2`。
 
 详细记录见 [兼容性记录](docs/compatibility.md)。
